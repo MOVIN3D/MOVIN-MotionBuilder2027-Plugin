@@ -1,4 +1,4 @@
-# MOVIN MotionBuilder 2027 Plugin v3.3.2
+# MOVIN MotionBuilder 2027 Plugin v3.4.0
 
 Receive live motion from MOVIN Studio in Autodesk MotionBuilder 2027, on a skeleton the
 plugin builds for you or on a character that is already in your scene.
@@ -6,13 +6,13 @@ plugin builds for you or on a character that is already in your scene.
 ## Requirements
 
 - **Autodesk MotionBuilder 2027**, Windows 64-bit. Other MotionBuilder versions are not supported.
-- **MOVIN Studio v3.3.2 or later**, which has **MotionBuilder** in its streaming platform list.
+- **MOVIN Studio v3.4.0 or later**, which has **MotionBuilder** in its streaming platform list.
 
 For Character streaming, load the same character model in Studio and MotionBuilder.
 
 ## Installation
 
-1. Download **MOVIN-MotionBuilder2027-Plugin-v3.3.2.zip** from the
+1. Download **MOVIN-MotionBuilder2027-Plugin-v3.4.0.zip** from the
    [latest release](https://github.com/MOVIN3D/MOVIN-MotionBuilder2027-Plugin/releases/latest)
    and extract it.
 2. Close MotionBuilder.

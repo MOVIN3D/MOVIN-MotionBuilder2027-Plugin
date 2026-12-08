@@ -1,8 +1,8 @@
 # Changelog
 
-## 3.3.2 — 2026-12-08
+## 3.4.0 — 2026-12-08
 
-First release. Requires MotionBuilder 2027 on Windows and MOVIN Studio v3.3.2 or later.
+First release. Requires MotionBuilder 2027 on Windows and MOVIN Studio v3.4.0 or later.
 
 - Add the **MOVIN Live** device, which receives MOVIN Studio's MotionBuilder stream on
   UDP port 11238.
